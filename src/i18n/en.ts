@@ -1,5 +1,5 @@
 // English copy. Every key here must also exist in cs.ts.
-// Wrap a word in <em>…</em> to set it in italics, <strong>…</strong> for bold.
+// Wrap a word in <strong>…</strong> for bold.
 
 export const en = {
   lang: 'en',
@@ -65,7 +65,7 @@ export const en = {
   roles: ['singer', 'dancer', 'actor', 'model', 'songwriter'],
 
   about: {
-    heading: 'about <em>me</em>',
+    heading: 'about me',
     imageAlt: 'Nina Schwarz laughing, seated on a stool in a white suit against a pink backdrop',
     paragraphs: [
       'Nina Schwarz is a New York City-based performer even though at heart she is a proud Czech girl. As @ninaschwarz_ on social media, Nina shares her artistic journey, captivating an ever-growing audience. She graduated from the prestigious Prague Conservatory where she obtained her <strong>Associate Degree</strong> in two different music majors and in addition to that she chose to graduate from Piano Performance. Nina further decided to follow her music journey to New York City and graduated with a Degree in Musical Theatre from <strong>The American Musical &amp; Dramatic Academy</strong> in 2024.',
@@ -83,7 +83,7 @@ export const en = {
   },
 
   tapes: {
-    heading: 'check out my <em>performances</em>',
+    heading: 'check out my performances',
     items: [
       { title: '[Paint]fully Obvious', alt: 'Nina Schwarz in “[Paint]fully Obvious”, on stage in a pink dress' },
       { title: 'Significant Other', alt: 'Nina Schwarz in “Significant Other”, on stage wearing a bridal veil' },
@@ -109,13 +109,13 @@ export const en = {
   },
 
   work: {
-    heading: 'see more of my <em>work</em>',
+    heading: 'see more of my work',
     cta: 'all projects',
     view: 'View project',
   },
 
   contact: {
-    heading: 'get in <em>touch</em>',
+    heading: 'get in touch',
     emailLabel: 'email',
     phoneLabel: 'phone',
     socialLabel: 'follow',
@@ -157,7 +157,7 @@ export const en = {
 
   notFound: {
     title: 'Page not found — Nina Schwarz',
-    heading: 'this page took a <em>bow</em>',
+    heading: 'this page took a bow',
     text: 'The page you are looking for has left the stage.',
     cta: 'back to the start',
   },

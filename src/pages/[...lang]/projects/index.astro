@@ -89,10 +89,11 @@ const t = useTranslations(lang);
 
   .plist__title {
     font-family: var(--font-display);
-    font-size: clamp(3.5rem, min(12vw, 16.5vh), 11.5rem);
-    font-size: clamp(3.5rem, min(12vw, 16.5svh), 11.5rem);
-    line-height: 1;
-    letter-spacing: -0.025em;
+    font-weight: var(--display-weight);
+    font-size: clamp(2.75rem, min(9.5vw, 13vh), 9rem);
+    font-size: clamp(2.75rem, min(9.5vw, 13svh), 9rem);
+    line-height: 1.1;
+    letter-spacing: -0.05em;
     transition:
       transform 0.6s var(--ease-out),
       opacity 0.4s var(--ease);
@@ -150,7 +151,6 @@ const t = useTranslations(lang);
 
     .plist__link:hover .plist__title,
     .plist__link:focus-visible .plist__title {
-      font-style: italic;
       transform: translateX(clamp(0.5rem, 2vw, 2rem));
     }
 

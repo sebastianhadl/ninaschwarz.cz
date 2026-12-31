@@ -17,8 +17,8 @@ const run = [...t.roles, ...t.roles];
     {
       [0, 1].map(() => (
         <ul class="marquee__group">
-          {run.map((role, i) => (
-            <li class:list={{ 'marquee__item--italic': i % 2 === 1 }}>
+          {run.map((role) => (
+            <li>
               {role}
               <span class="marquee__star">✦</span>
             </li>
@@ -58,21 +58,17 @@ const run = [...t.roles, ...t.roles];
     display: flex;
     align-items: center;
     font-family: var(--font-display);
-    font-size: clamp(1.5rem, 3.6vw, 3.25rem);
-    line-height: 1.1;
-    letter-spacing: -0.015em;
+    font-weight: var(--display-weight);
+    font-size: clamp(1.25rem, 2.8vw, 2.5rem);
+    line-height: 1.2;
+    letter-spacing: -0.04em;
     white-space: nowrap;
-  }
-
-  .marquee__item--italic {
-    font-style: italic;
   }
 
   .marquee__star {
     margin-inline: clamp(1rem, 2vw, 2rem);
     font-family: var(--font-sans);
     font-size: 0.34em;
-    font-style: normal;
     color: var(--gold);
   }
 
