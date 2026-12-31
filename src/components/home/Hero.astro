@@ -43,7 +43,22 @@ const wideSizes = '162vh';
   </picture>
 
   <div class="hero__content">
-    <p class="hero__tagline">{t.hero.tagline.map((word) => <span>{word}</span>)}</p>
+    <p class="hero__roles">
+      {
+        t.hero.tagline.map((word, i) => (
+          <>
+            {i > 0 && (
+              <span class="hero__star" aria-hidden="true">
+                ✦
+              </span>
+            )}
+            <span class="hero__role" style={`--i:${i}`}>
+              {word}
+            </span>
+          </>
+        ))
+      }
+    </p>
     <h1 class="hero__name">
       <span class="hero__word"><span>Nina</span></span>
       <span class="hero__word hero__word--second"><span>Schwarz</span></span>
@@ -119,18 +134,90 @@ const wideSizes = '162vh';
     padding: 0 var(--pad) clamp(0.75rem, 2vw, 1.75rem);
   }
 
-  .hero__tagline {
+  /* The three roles sit in a row; a gold spotlight moves from one to the next,
+     so each takes its turn while the other two wait in the half-dark. */
+  .hero__roles {
+    --turn: 2.4s; /* how long each role holds the light */
     display: flex;
     flex-wrap: wrap;
-    gap: 0.25em 1.6em;
-    margin-bottom: clamp(0.35rem, 1.2vw, 0.9rem);
-    padding-left: 0.08em;
-    font-size: clamp(0.6875rem, 0.6rem + 0.35vw, 0.9375rem);
-    font-weight: 600;
-    letter-spacing: 0.3em;
-    text-transform: uppercase;
-    color: var(--gold);
+    align-items: center;
+    gap: 0.2em 0.7em;
+    margin-bottom: clamp(0.5rem, 1.4vw, 1.1rem);
+    padding-left: 0.06em;
+    font-family: var(--font-display);
+    font-size: clamp(1.05rem, 0.85rem + 0.95vw, 1.85rem);
+    font-weight: var(--display-weight);
+    line-height: 1.2;
+    letter-spacing: -0.03em;
+    text-transform: lowercase;
     animation: hero-fade 1.2s var(--ease-out) 0.9s both;
+  }
+
+  .hero__role {
+    position: relative;
+    color: var(--gold);
+  }
+
+  .hero__role::after {
+    content: '';
+    position: absolute;
+    inset: auto 0 -0.12em;
+    height: 0.07em;
+    min-height: 1.5px;
+    background: var(--gold);
+    transform: scaleX(0);
+    transform-origin: left;
+  }
+
+  .hero__star {
+    font-size: 0.4em;
+    color: var(--gold);
+    opacity: 0.7;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .hero__role {
+      color: rgba(247, 245, 240, 0.5);
+      animation: hero-spot calc(var(--turn) * 3) var(--ease) calc(var(--i) * var(--turn) + 1.8s) infinite;
+    }
+
+    .hero__role::after {
+      animation: hero-spot-line calc(var(--turn) * 3) var(--ease-out) calc(var(--i) * var(--turn) + 1.8s) infinite;
+    }
+  }
+
+  /* One third of the loop in the light (there are three roles), the rest dimmed. */
+  @keyframes hero-spot {
+    0%,
+    36%,
+    100% {
+      color: rgba(247, 245, 240, 0.5);
+    }
+    5%,
+    30% {
+      color: var(--gold);
+    }
+  }
+
+  @keyframes hero-spot-line {
+    0% {
+      transform: scaleX(0);
+      transform-origin: left;
+    }
+    12%,
+    28% {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+    28.01% {
+      transform: scaleX(1);
+      transform-origin: right;
+    }
+    38%,
+    100% {
+      transform: scaleX(0);
+      transform-origin: right;
+    }
   }
 
   .hero__name {
@@ -202,7 +289,7 @@ const wideSizes = '162vh';
       line-height: 0.92;
     }
 
-    .hero__tagline {
+    .hero__roles {
       margin-bottom: 0.9rem;
     }
   }
