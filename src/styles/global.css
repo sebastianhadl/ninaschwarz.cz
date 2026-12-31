@@ -15,8 +15,10 @@
   --gold-deep: #8a6a00;
 
   /* type */
-  --font-display: 'Instrument Serif', 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', Georgia, serif;
   --font-sans: 'Manrope Variable', 'Manrope', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+  /* Headlines use the same family as the text, set heavier and tighter. */
+  --font-display: var(--font-sans);
+  --display-weight: 500;
 
   /* layout */
   --pad: clamp(1.25rem, 4vw, 3.5rem);
@@ -220,23 +222,17 @@ strong {
 
 .display {
   font-family: var(--font-display);
-  font-weight: 400;
-  font-size: clamp(3rem, 8.4vw, 8rem);
-  line-height: 0.92;
-  letter-spacing: -0.02em;
+  font-weight: var(--display-weight);
+  font-size: clamp(2.4rem, 6.4vw, 6rem);
+  line-height: 1;
+  letter-spacing: -0.045em;
   text-wrap: balance;
-}
-
-.display em,
-.serif-em {
-  font-style: italic;
 }
 
 /* Registered-trademark sign inside large display type (e.g. Avon®) */
 .reg {
   font-family: var(--font-sans);
   font-size: 0.2em;
-  font-style: normal;
   font-weight: 500;
   letter-spacing: 0;
   line-height: 1;

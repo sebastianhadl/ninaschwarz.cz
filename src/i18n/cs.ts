@@ -1,5 +1,5 @@
 // Czech copy. Mirrors en.ts key for key.
-// Wrap a word in <em>…</em> to set it in italics, <strong>…</strong> for bold.
+// Wrap a word in <strong>…</strong> for bold.
 
 import type { Dictionary } from './en';
 
@@ -67,7 +67,7 @@ export const cs: Dictionary = {
   roles: ['zpěvačka', 'tanečnice', 'herečka', 'modelka', 'skladatelka'],
 
   about: {
-    heading: 'o <em>mně</em>',
+    heading: 'o mně',
     imageAlt: 'Nina Schwarz se směje, sedí na stoličce v bílém obleku na růžovém pozadí',
     paragraphs: [
       'Nina Schwarz je performerka žijící v New Yorku, i když v srdci zůstává hrdou Češkou. Na sociálních sítích sdílí pod jménem @ninaschwarz_ svou uměleckou cestu a oslovuje stále rostoucí publikum. Vystudovala prestižní Pražskou konzervatoř, kde získala <strong>absolutorium</strong> ve dvou hudebních oborech, a navíc absolvovala také hru na klavír. Za hudbou se poté vydala do New Yorku, kde v roce 2024 absolvovala obor muzikálové divadlo na <strong>The American Musical &amp; Dramatic Academy</strong>.',
@@ -85,7 +85,7 @@ export const cs: Dictionary = {
   },
 
   tapes: {
-    heading: 'podívejte se na má <em>vystoupení</em>',
+    heading: 'podívejte se na má vystoupení',
     items: [
       { title: '[Paint]fully Obvious', alt: 'Nina Schwarz v inscenaci „[Paint]fully Obvious“, na jevišti v růžových šatech' },
       { title: 'Significant Other', alt: 'Nina Schwarz v inscenaci „Significant Other“, na jevišti se svatebním závojem' },
@@ -111,13 +111,13 @@ export const cs: Dictionary = {
   },
 
   work: {
-    heading: 'další z mé <em>tvorby</em>',
+    heading: 'další z mé tvorby',
     cta: 'všechny projekty',
     view: 'Zobrazit projekt',
   },
 
   contact: {
-    heading: 'ozvěte <em>se</em>',
+    heading: 'ozvěte se',
     emailLabel: 'e-mail',
     phoneLabel: 'telefon',
     socialLabel: 'sledujte',
@@ -159,7 +159,7 @@ export const cs: Dictionary = {
 
   notFound: {
     title: 'Stránka nenalezena — Nina Schwarz',
-    heading: 'tahle stránka se už <em>uklonila</em>',
+    heading: 'tahle stránka se už uklonila',
     text: 'Stránka, kterou hledáte, odešla ze scény.',
     cta: 'zpět na začátek',
   },

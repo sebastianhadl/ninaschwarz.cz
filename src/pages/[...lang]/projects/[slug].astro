@@ -285,10 +285,10 @@ const schema = [
   .phero__title {
     margin-top: 0.5rem;
     font-family: var(--font-display);
-    font-weight: 400;
-    font-size: clamp(5rem, 24vw, 23rem);
-    line-height: 0.82;
-    letter-spacing: -0.03em;
+    font-weight: 600;
+    font-size: clamp(4rem, 19vw, 18rem);
+    line-height: 0.9;
+    letter-spacing: -0.06em;
     white-space: nowrap;
     animation: phero-rise 1.3s var(--ease-out) both;
   }
@@ -296,7 +296,7 @@ const schema = [
   /* The video overlaps the foot of the title, like a card laid over a poster. */
   .phero__video {
     position: relative;
-    margin-top: clamp(-7rem, -7vw, -1.5rem);
+    margin-top: clamp(-4.5rem, -4.5vw, -0.75rem);
     padding-bottom: clamp(3rem, 7vw, 6rem);
     animation: phero-rise 1.4s var(--ease-out) 0.15s both;
   }
@@ -353,10 +353,10 @@ const schema = [
 
   .pinfo__headline {
     font-family: var(--font-display);
-    font-weight: 400;
-    font-size: clamp(2.25rem, 4.6vw, 4.5rem);
-    line-height: 1;
-    letter-spacing: -0.02em;
+    font-weight: var(--display-weight);
+    font-size: clamp(1.8rem, 3.5vw, 3.4rem);
+    line-height: 1.08;
+    letter-spacing: -0.04em;
     text-wrap: balance;
   }
 
@@ -380,8 +380,10 @@ const schema = [
   .pinfo__facts dd {
     margin-top: 0.3rem;
     font-family: var(--font-display);
-    font-size: clamp(1.4rem, 2vw, 1.9rem);
-    line-height: 1.15;
+    font-weight: var(--display-weight);
+    font-size: clamp(1.1rem, 1.5vw, 1.4rem);
+    line-height: 1.2;
+    letter-spacing: -0.03em;
   }
 
   .pinfo__actions {
@@ -497,9 +499,10 @@ const schema = [
 
   .ppager__title {
     font-family: var(--font-display);
-    font-size: clamp(2.5rem, 8vw, 7rem);
-    line-height: 0.95;
-    letter-spacing: -0.02em;
+    font-weight: var(--display-weight);
+    font-size: clamp(2rem, 6vw, 5.25rem);
+    line-height: 1;
+    letter-spacing: -0.05em;
   }
 
   @media (max-width: 52rem) {
