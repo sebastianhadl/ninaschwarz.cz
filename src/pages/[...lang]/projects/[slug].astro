@@ -72,7 +72,7 @@ const schema = [
           {t.projects.back}
         </a>
         <p class="eyebrow phero__meta">
-          {kind} · {project.released}
+          {kind} <span class="meta-year">{project.released}</span>
         </p>
         <h1 class="phero__title" set:html={displayTitle(project.title)} />
       </div>

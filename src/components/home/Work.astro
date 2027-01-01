@@ -33,7 +33,7 @@ const t = useTranslations(lang);
                 <Photo src={cover} widths={[480, 720, 960, 1400, 1800]} sizes="(min-width: 52rem) 46vw, 92vw" alt="" />
                 <span class="card__body">
                   <span class="card__meta">
-                    {t.projects.kind[project.kind]} · {project.released}
+                    {t.projects.kind[project.kind]} <span class="meta-year">{project.released}</span>
                   </span>
                   <span class="card__title" set:html={displayTitle(project.title)} />
                 </span>

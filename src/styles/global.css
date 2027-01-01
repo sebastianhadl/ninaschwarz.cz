@@ -249,6 +249,11 @@ strong {
   color: var(--muted);
 }
 
+/* Release year after a label such as "Single": set apart by space alone. */
+.meta-year {
+  margin-left: 0.7em;
+}
+
 .lead {
   font-size: clamp(1.1rem, 1rem + 0.5vw, 1.35rem);
   line-height: 1.6;
