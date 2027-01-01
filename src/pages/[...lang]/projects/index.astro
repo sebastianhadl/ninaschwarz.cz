@@ -34,7 +34,7 @@ const t = useTranslations(lang);
                 </span>
                 <span class="plist__title" set:html={displayTitle(project.title)} />
                 <span class="plist__meta">
-                  {t.projects.kind[project.kind]} · {project.released}
+                  {t.projects.kind[project.kind]} <span class="meta-year">{project.released}</span>
                 </span>
               </a>
             </li>
